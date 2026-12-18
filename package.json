@@ -1,0 +1,9 @@
+{
+  "name": "subhansu-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal profile site with a live view counter and an owner-only journey (Netlify Functions + Netlify Blobs)",
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
+  }
+}
